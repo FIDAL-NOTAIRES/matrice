@@ -31,5 +31,20 @@
       "path": "/api/relance",
       "schedule": "0 6 * * 1-5"
     }
+  ],
+  "headers": [
+    {
+      "source": "/data/corrections.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
   ]
 }
